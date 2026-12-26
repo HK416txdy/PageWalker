@@ -1,3 +1,43 @@
-/target
-/concepts
-/docs
+# Local planning and prompts
+/docs/
+/concepts/
+prompts/
+prompt/
+prompt.md
+prompts.md
+prompt.txt
+prompts.txt
+*.prompt
+*.prompt.md
+*.prompt.txt
+
+# Local tests, fixtures and reports
+tests/
+test/
+integration_test/
+testdata/
+fixtures/
+experiments/
+test-results/
+coverage/
+*.test.log
+*.test.txt
+*_test.dart
+
+# Local settings and build products
+.env
+.env.*
+!.env.example
+.idea/
+target/
+/dist/
+/app/android/build/
+/app/android/app/build/
+/app/android/.kotlin/
+/app/android/app/src/main/jniLibs/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
